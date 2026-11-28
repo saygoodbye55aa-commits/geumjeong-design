@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saygoodbye55aa-commits.github.io/geumjeong-design/sitemap.xml
